@@ -14,6 +14,7 @@ Voiceover bahasa Indonesia untuk konten geologi emas KTDN, dibuat dengan ElevenL
 | Judul | Durasi | Suara | Audio | Naskah |
 |---|---|---|---|---|
 | Emas Bukit Barisan, Sumatra Barat | 75 detik | Aldi | [MP3](audio/VO_BukitBarisan_Sumbar_Aldi_75s.mp3) | [naskah](naskah/bukit-barisan-sumbar.md) |
+| Emas Pasaman, Sumatra Barat | 70 detik | Aldi | [MP3](audio/VO_Pasaman_Aldi_70s.mp3) | [naskah](naskah/pasaman.md) |
 | Sabuk Emas Mother Lode, California (versi awal) | 80 detik | Jarwo | — | [naskah](naskah/mother-lode-california.md) |
 
 ## Catatan
