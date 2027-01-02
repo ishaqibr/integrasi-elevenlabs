@@ -1,0 +1,93 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,5,90,90,0,1
+Style: Hook,Poppins ExtraBold,150,&H0000D7FF,&H0000D7FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,9,4,8,60,60,380,1
+Style: Label,Poppins ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H001A1AC8,&H001A1AC8,-1,0,0,0,100,100,0,0,3,14,0,8,70,70,400,1
+Style: Brand,Poppins Bold,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,7,48,0,170,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.36,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}SUMATRA {\c&H00FFFFFF&}PERNAH {\c&H00FFFFFF&}DIJULUKI
+Dialogue: 1,0:00:01.36,0:00:02.68,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}PULAU {\c&H0000D7FF&}EMAS.
+Dialogue: 1,0:00:02.68,0:00:03.76,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}JEJAKNYA {\c&H00FFFFFF&}MASIH {\c&H00FFFFFF&}ADA
+Dialogue: 1,0:00:03.76,0:00:05.02,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DI {\c&H00FFFFFF&}SUMATRA {\c&H00FFFFFF&}BARAT...
+Dialogue: 1,0:00:05.02,0:00:05.82,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}KALAU {\c&H00FFFFFF&}ANDA {\c&H00FFFFFF&}TAHU
+Dialogue: 1,0:00:05.82,0:00:07.22,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}CARA {\c&H00FFFFFF&}MEMBACANYA.
+Dialogue: 1,0:00:07.22,0:00:08.52,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}AHLI {\c&H00FFFFFF&}GEOLOGI {\c&H00FFFFFF&}MEMBACA
+Dialogue: 1,0:00:08.52,0:00:09.80,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}TIGA {\c&H0000D7FF&}PETUNJUK.
+Dialogue: 1,0:00:09.80,0:00:10.60,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}PETUNJUK {\c&H0000D7FF&}KETIGA,
+Dialogue: 1,0:00:10.60,0:00:11.88,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}JUSTRU {\c&H00FFFFFF&}YANG {\c&H00FFFFFF&}PALING
+Dialogue: 1,0:00:11.88,0:00:13.48,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}MUDAH {\c&H00FFFFFF&}DITEMUKAN {\c&H00FFFFFF&}WARGA.
+Dialogue: 1,0:00:13.48,0:00:14.72,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}PETUNJUK {\c&H0000D7FF&}PERTAMA:
+Dialogue: 1,0:00:14.72,0:00:15.68,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}PATAHAN.
+Dialogue: 1,0:00:15.72,0:00:16.76,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}SESAR {\c&H00FFFFFF&}BESAR {\c&H00FFFFFF&}SUMATRA
+Dialogue: 1,0:00:16.76,0:00:17.68,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}MEMBELAH {\c&H00FFFFFF&}PULAU {\c&H00FFFFFF&}INI
+Dialogue: 1,0:00:17.68,0:00:18.93,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}SEPANJANG {\c&H00FFFFFF&}HAMPIR {\c&H00FFFFFF&}DUA
+Dialogue: 1,0:00:18.93,0:00:19.94,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}RIBU {\c&H00FFFFFF&}KILOMETER,
+Dialogue: 1,0:00:19.94,0:00:21.66,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}MENYUSURI {\c&H00FFFFFF&}BUKIT {\c&H00FFFFFF&}BARISAN.
+Dialogue: 1,0:00:21.66,0:00:22.30,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DI {\c&H00FFFFFF&}JALUR {\c&H00FFFFFF&}INILAH
+Dialogue: 1,0:00:22.30,0:00:23.42,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}CAIRAN {\c&H00FFFFFF&}PANAS {\c&H00FFFFFF&}DARI
+Dialogue: 1,0:00:23.42,0:00:24.52,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}PERUT {\c&H00FFFFFF&}BUMI {\c&H00FFFFFF&}NAIK,
+Dialogue: 1,0:00:24.52,0:00:25.60,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}LALU {\c&H00FFFFFF&}MENINGGALKAN {\c&H00FFFFFF&}URAT
+Dialogue: 1,0:00:25.60,0:00:26.62,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}KUARSA {\c&H00FFFFFF&}YANG {\c&H00FFFFFF&}BISA
+Dialogue: 1,0:00:26.62,0:00:27.36,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}MENGANDUNG {\c&H0000D7FF&}EMAS.
+Dialogue: 1,0:00:27.36,0:00:29.04,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}PETUNJUK {\c&H0000D7FF&}KEDUA:
+Dialogue: 1,0:00:29.04,0:00:29.98,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}BATUAN.
+Dialogue: 1,0:00:29.98,0:00:30.72,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}CARI {\c&H00FFFFFF&}URAT {\c&H0000D7FF&}KUARSA
+Dialogue: 1,0:00:30.72,0:00:31.28,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}PUTIH,
+Dialogue: 1,0:00:31.28,0:00:32.14,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DAN {\c&H0000D7FF&}BATUAN {\c&H00FFFFFF&}YANG
+Dialogue: 1,0:00:32.14,0:00:33.14,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}BERUBAH {\c&H00FFFFFF&}WARNA,
+Dialogue: 1,0:00:33.14,0:00:34.12,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}PUCAT {\c&H00FFFFFF&}ATAU {\c&H00FFFFFF&}MERAH
+Dialogue: 1,0:00:34.12,0:00:36.06,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}BERKARAT {\c&H00FFFFFF&}KARENA {\c&H0000D7FF&}ALTERASI.
+Dialogue: 1,0:00:36.06,0:00:37.30,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}PETUNJUK {\c&H0000D7FF&}KETIGA:
+Dialogue: 1,0:00:37.30,0:00:38.08,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}SUNGAI.
+Dialogue: 1,0:00:38.08,0:00:39.84,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}HUJAN {\c&H00FFFFFF&}MENGIKIS {\c&H00FFFFFF&}PERBUKITAN,
+Dialogue: 1,0:00:39.84,0:00:41.32,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}MELEPAS {\c&H00FFFFFF&}BUTIRAN {\c&H0000D7FF&}EMAS,
+Dialogue: 1,0:00:41.32,0:00:42.38,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}LALU {\c&H00FFFFFF&}MENGENDAPKANNYA {\c&H00FFFFFF&}DI
+Dialogue: 1,0:00:42.38,0:00:43.86,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}PASIR {\c&H00FFFFFF&}DAN {\c&H00FFFFFF&}KERIKIL.
+Dialogue: 1,0:00:43.86,0:00:44.86,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DARI {\c&H0000D7FF&}PASAMAN,
+Dialogue: 1,0:00:44.86,0:00:45.56,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}SIJUNJUNG,
+Dialogue: 1,0:00:45.56,0:00:46.58,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}DHARMASRAYA,
+Dialogue: 1,0:00:46.58,0:00:47.84,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}HINGGA {\c&H0000D7FF&}SOLOK {\c&H00FFFFFF&}SELATAN,
+Dialogue: 1,0:00:47.84,0:00:48.82,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}WARGA {\c&H00FFFFFF&}MASIH {\c&H00FFFFFF&}MENDULANG
+Dialogue: 1,0:00:48.82,0:00:50.10,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}EMAS {\c&H00FFFFFF&}DARI {\c&H0000D7FF&}SUNGAI.
+Dialogue: 1,0:00:50.10,0:00:50.98,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}BAHKAN {\c&H00FFFFFF&}PADA {\c&H00FFFFFF&}ABAD
+Dialogue: 1,0:00:50.98,0:00:51.98,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}KETUJUH {\c&H00FFFFFF&}BELAS,
+Dialogue: 1,0:00:51.98,0:00:53.04,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}VOC {\c&H00FFFFFF&}SUDAH {\c&H00FFFFFF&}MEMBUKA
+Dialogue: 1,0:00:53.04,0:00:53.86,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}TAMBANG {\c&H0000D7FF&}EMAS {\c&H00FFFFFF&}DI
+Dialogue: 1,0:00:53.86,0:00:54.56,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}SALIDO,
+Dialogue: 1,0:00:54.56,0:00:55.30,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}PESISIR {\c&H00FFFFFF&}SELATAN.
+Dialogue: 1,0:00:55.30,0:00:56.64,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}JADI {\c&H00FFFFFF&}INGAT:
+Dialogue: 1,0:00:56.64,0:00:57.62,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}EMAS {\c&H00FFFFFF&}TIDAK {\c&H00FFFFFF&}TERSEBAR
+Dialogue: 1,0:00:57.62,0:00:58.24,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}ACAK.
+Dialogue: 1,0:00:58.24,0:00:59.88,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}IA {\c&H00FFFFFF&}MENGIKUTI {\c&H0000D7FF&}PATAHAN,
+Dialogue: 1,0:00:59.88,0:01:00.58,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}BATUAN,
+Dialogue: 1,0:01:00.58,0:01:01.44,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DAN {\c&H0000D7FF&}SUNGAI.
+Dialogue: 1,0:01:01.44,0:01:02.27,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}TAPI {\c&H00FFFFFF&}TANDA {\c&H00FFFFFF&}DI
+Dialogue: 1,0:01:02.27,0:01:03.94,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}LAPANGAN {\c&H00FFFFFF&}BARU {\c&H0000D7FF&}INDIKASI.
+Dialogue: 1,0:01:03.94,0:01:04.80,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}BUKTIKAN {\c&H00FFFFFF&}DENGAN {\c&H00FFFFFF&}UJI
+Dialogue: 1,0:01:04.80,0:01:05.42,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}LABORATORIUM,
+Dialogue: 1,0:01:05.42,0:01:06.88,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DAN {\c&H00FFFFFF&}MENAMBANGLAH {\c&H00FFFFFF&}LEWAT
+Dialogue: 1,0:01:06.88,0:01:08.02,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}IZIN {\c&H00FFFFFF&}YANG {\c&H0000D7FF&}SAH.
+Dialogue: 1,0:01:08.02,0:01:09.00,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H00FFFFFF&}DI {\c&H00FFFFFF&}DAERAHMU,
+Dialogue: 1,0:01:09.00,0:01:09.72,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}EMAS {\c&H00FFFFFF&}DIDULANG {\c&H00FFFFFF&}DI
+Dialogue: 1,0:01:09.72,0:01:10.58,Cap,,0,0,0,,{\pos(540,1180)\fad(40,0)}{\c&H0000D7FF&}SUNGAI {\c&H0000D7FF&}APA?
+Dialogue: 2,0:00:00.00,0:00:03.40,Hook,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}PULAU EMAS
+Dialogue: 2,0:00:07.10,0:00:13.40,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}3 PETUNJUK EMAS
+Dialogue: 2,0:00:17.60,0:00:27.30,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}PETUNJUK 1 · PATAHAN
+Dialogue: 2,0:00:27.30,0:00:35.90,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}PETUNJUK 2 · BATUAN
+Dialogue: 2,0:00:35.90,0:00:43.80,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}PETUNJUK 3 · SUNGAI
+Dialogue: 2,0:00:47.80,0:00:50.00,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}EMAS ALUVIAL
+Dialogue: 2,0:00:50.00,0:00:55.20,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}SALIDO · ABAD KE-17
+Dialogue: 2,0:00:58.40,0:01:01.30,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}PATAHAN · BATUAN · SUNGAI
+Dialogue: 2,0:01:01.30,0:01:03.80,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}INDIKASI ≠ CADANGAN
+Dialogue: 2,0:01:03.80,0:01:07.80,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}UJI LAB · IZIN SAH
+Dialogue: 2,0:01:07.80,0:01:11.00,Label,,0,0,0,,{\fad(80,80)\t(0,180,\fscx108\fscy108)\t(180,320,\fscx100\fscy100)}SUNGAI APA?
+Dialogue: 0,0:00:00.00,0:01:11.00,Brand,,0,0,0,,{\b1}KOPERASI TAMBANG\N DIGITAL NUSANTARA\N{\c&H0000D7FF&}Penulis: Ishaq Ibrahim\N{\c&H00FFFFFF&\fs24\b0}Visual ilustrasi AI
